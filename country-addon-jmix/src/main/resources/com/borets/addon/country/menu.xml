@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<menu-config xmlns="http://jmix.io/schema/ui/menu">
+
+    <menu id="country" caption="msg://com.borets.addon.country/menu.addon" insertAfter="administration">
+        <item screen="country_Country.browse" caption="msg://com.borets.addon.country/menu_config.country_Country.browse"/>
+    </menu>
+
+</menu-config>

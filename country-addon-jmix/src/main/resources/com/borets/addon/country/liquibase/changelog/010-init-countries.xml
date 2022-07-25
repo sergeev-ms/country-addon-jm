@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+    <changeSet id="1" author="country">
+        <createTable tableName="COUNTRY_COUNTRY">
+            <column name="ID" type="UUID">
+                <constraints nullable="false" primaryKey="true" primaryKeyName="PK_COUNTRY_COUNTRY"/>
+            </column>
+            <column name="VERSION" type="INT">
+                <constraints nullable="false"/>
+            </column>
+            <column name="CREATED_BY" type="VARCHAR(255)"/>
+            <column name="CREATED_DATE" type="DATETIME"/>
+            <column name="DELETED_BY" type="VARCHAR(255)"/>
+            <column name="DELETED_DATE" type="DATETIME"/>
+            <column name="LAST_MODIFIED_BY" type="VARCHAR(255)"/>
+            <column name="LAST_MODIFIED_DATE" type="DATETIME"/>
+            <column name="NAME" type="VARCHAR(255)"/>
+            <column name="CODE" type="VARCHAR(5)"/>
+            <column name="ISO" type="VARCHAR(5)"/>
+        </createTable>
+    </changeSet>
+    <changeSet id="2" author="country">
+        <insert tableName="COUNTRY_COUNTRY" dbms="postgresql, mssql, hsqldb">
+            <column name="ID" value="1b51b2ef-8864-f9ed-3ace-b4b3942387cf"/>
+            <column name="VERSION" value="1"/>
+            <column name="CREATED_BY" value="admin"/>
+            <column name="CREATED_DATE" valueDate="2018-03-29T16:33:51.0000000"/>
+            <column name="NAME" value="USA"/>
+            <column name="CODE" value="USA"/>
+            <column name="ISO" value="US"/>
+        </insert>
+        <insert tableName="COUNTRY_COUNTRY" dbms="postgresql, mssql, hsqldb">
+            <column name="ID" value="3001d13e-980e-3d00-736b-3c1525be5b48"/>
+            <column name="VERSION" value="1"/>
+            <column name="CREATED_BY" value="admin"/>
+            <column name="CREATED_DATE" valueDate="2018-03-29T16:33:51.0000000"/>
+            <column name="NAME" value="Colombia"/>
+            <column name="CODE" value="COL"/>
+            <column name="ISO" value="CO"/>
+        </insert>
+        <insert tableName="COUNTRY_COUNTRY" dbms="postgresql, mssql, hsqldb">
+            <column name="ID" value="91062f21-c2e4-aaac-29e8-9d5fe72230cc"/>
+            <column name="VERSION" value="1"/>
+            <column name="CREATED_BY" value="admin"/>
+            <column name="CREATED_DATE" valueDate="2018-03-29T16:33:51.0000000"/>
+            <column name="NAME" value="Brazil"/>
+            <column name="CODE" value="BRA"/>
+            <column name="ISO" value="BR"/>
+        </insert>
+        <insert tableName="COUNTRY_COUNTRY" dbms="postgresql, mssql, hsqldb">
+            <column name="ID" value="279eaa51-5631-dd5d-7962-f767c99bb6fa"/>
+            <column name="VERSION" value="1"/>
+            <column name="CREATED_BY" value="admin"/>
+            <column name="CREATED_DATE" valueDate="2018-03-29T16:33:51.0000000"/>
+            <column name="NAME" value="Canada"/>
+            <column name="CODE" value="CAN"/>
+            <column name="ISO" value="CA"/>
+        </insert>
+        <insert tableName="COUNTRY_COUNTRY" dbms="postgresql, mssql, hsqldb">
+            <column name="ID" value="1a24baeb-bd09-b3bb-64c4-b7cceae578db"/>
+            <column name="VERSION" value="1"/>
+            <column name="CREATED_BY" value="admin"/>
+            <column name="CREATED_DATE" valueDate="2018-03-29T16:33:51.0000000"/>
+            <column name="NAME" value="Serbia"/>
+            <column name="CODE" value="SRB"/>
+            <column name="ISO" value="RS"/>
+        </insert>
+        <insert tableName="COUNTRY_COUNTRY" dbms="postgresql, mssql, hsqldb">
+            <column name="ID" value="c4e96c55-e7f7-5eae-ab51-8a3a9ec13750"/>
+            <column name="VERSION" value="1"/>
+            <column name="CREATED_BY" value="admin"/>
+            <column name="CREATED_DATE" valueDate="2018-03-29T16:33:51.0000000"/>
+            <column name="NAME" value="Egypt"/>
+            <column name="CODE" value="EGY"/>
+            <column name="ISO" value="EG"/>
+        </insert>
+        <insert tableName="COUNTRY_COUNTRY" dbms="postgresql, mssql, hsqldb">
+            <column name="ID" value="9ed1076e-7712-bfb7-659e-ff952b07580c"/>
+            <column name="VERSION" value="1"/>
+            <column name="CREATED_BY" value="admin"/>
+            <column name="CREATED_DATE" valueDate="2018-03-29T16:33:51.0000000"/>
+            <column name="NAME" value="Kuwait"/>
+            <column name="CODE" value="KWT"/>
+            <column name="ISO" value="KW"/>
+        </insert>
+        <insert tableName="COUNTRY_COUNTRY" dbms="postgresql, mssql, hsqldb">
+            <column name="ID" value="22209ce4-82e4-f967-17ce-71765c2d0dde"/>
+            <column name="VERSION" value="1"/>
+            <column name="CREATED_BY" value="admin"/>
+            <column name="CREATED_DATE" valueDate="2018-03-29T16:33:51.0000000"/>
+            <column name="NAME" value="Venezuela"/>
+            <column name="CODE" value="VEN"/>
+            <column name="ISO" value="VE"/>
+        </insert>
+        <insert tableName="COUNTRY_COUNTRY" dbms="postgresql, mssql, hsqldb">
+            <column name="ID" value="f5f663ab-bbf5-2398-9699-bd6672773271"/>
+            <column name="VERSION" value="1"/>
+            <column name="CREATED_BY" value="admin"/>
+            <column name="CREATED_DATE" valueDate="2018-03-29T16:33:51.0000000"/>
+            <column name="NAME" value="Oman"/>
+            <column name="CODE" value="OMN"/>
+            <column name="ISO" value="OM"/>
+        </insert>
+        <insert tableName="COUNTRY_COUNTRY" dbms="postgresql, mssql, hsqldb">
+            <column name="ID" value="f35d2c86-5a0e-e1e7-1789-5b5c082d7508"/>
+            <column name="VERSION" value="1"/>
+            <column name="CREATED_BY" value="admin"/>
+            <column name="CREATED_DATE" valueDate="2018-03-29T16:33:51.0000000"/>
+            <column name="NAME" value="Congo"/>
+            <column name="CODE" value="COG"/>
+            <column name="ISO" value="CG"/>
+        </insert>
+        <insert tableName="COUNTRY_COUNTRY" dbms="postgresql, mssql, hsqldb">
+            <column name="ID" value="af7a46ff-bf5b-479f-b5fa-b68035e65569"/>
+            <column name="VERSION" value="1"/>
+            <column name="CREATED_BY" value="admin"/>
+            <column name="CREATED_DATE" valueDate="2018-03-29T16:33:51.0000000"/>
+            <column name="NAME" value="Gabon"/>
+            <column name="CODE" value="GAB"/>
+            <column name="ISO" value="GA"/>
+        </insert>
+        <insert tableName="COUNTRY_COUNTRY" dbms="postgresql, mssql, hsqldb">
+            <column name="ID" value="d242fc08-55a3-4659-9b7a-850f2bb09c19"/>
+            <column name="VERSION" value="1"/>
+            <column name="CREATED_BY" value="admin"/>
+            <column name="CREATED_DATE" valueDate="2018-03-29T16:33:51.0000000"/>
+            <column name="NAME" value="Cameroon"/>
+            <column name="CODE" value="CMR"/>
+            <column name="ISO" value="CM"/>
+        </insert>
+        <insert tableName="COUNTRY_COUNTRY" dbms="postgresql, mssql, hsqldb">
+            <column name="ID" value="80976389-aea3-403a-965a-1174bcecb64c"/>
+            <column name="VERSION" value="1"/>
+            <column name="CREATED_BY" value="admin"/>
+            <column name="CREATED_DATE" valueDate="2018-03-29T16:33:51.0000000"/>
+            <column name="NAME" value="Saudi Arabia"/>
+            <column name="CODE" value="SAU"/>
+            <column name="ISO" value="SA"/>
+        </insert>
+    </changeSet>
+
+</databaseChangeLog>

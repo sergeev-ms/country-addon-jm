@@ -1,0 +1,8 @@
+rootProject.name = 'country-addon-jmix-addon'
+
+include 'country-addon-jmix'
+include 'country-addon-jmix-starter'
+
+rootProject.children.each {
+    it.buildFileName = "${it.name}.gradle"
+}
