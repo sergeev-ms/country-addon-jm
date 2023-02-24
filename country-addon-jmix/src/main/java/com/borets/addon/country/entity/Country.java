@@ -134,7 +134,7 @@ public class Country {
     }
 
 
-    @DependsOnProperties(value = "iso")
+    @DependsOnProperties({"iso"})
     @JmixProperty
     public String getPicture() {
         final String path = "../../../flags/";
