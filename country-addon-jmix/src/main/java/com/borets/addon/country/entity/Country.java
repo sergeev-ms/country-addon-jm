@@ -33,29 +33,29 @@ public class Country {
     private Integer version;
 
     @CreatedBy
-    @Column(name = "CREATED_BY")
+    @Column(name = "CREATED_BY", length = 50)
     private String createdBy;
 
     @CreatedDate
-    @Column(name = "CREATED_DATE")
+    @Column(name = "CREATE_TS")
     @Temporal(TemporalType.TIMESTAMP)
     private Date createdDate;
 
     @DeletedBy
-    @Column(name = "DELETED_BY")
+    @Column(name = "DELETED_BY", length = 50)
     private String deletedBy;
 
     @DeletedDate
-    @Column(name = "DELETED_DATE")
+    @Column(name = "DELETE_TS")
     @Temporal(TemporalType.TIMESTAMP)
     private Date deletedDate;
 
     @LastModifiedBy
-    @Column(name = "LAST_MODIFIED_BY")
+    @Column(name = "UPDATED_BY", length = 50)
     private String lastModifiedBy;
 
     @LastModifiedDate
-    @Column(name = "LAST_MODIFIED_DATE")
+    @Column(name = "UPDATE_TS")
     @Temporal(TemporalType.TIMESTAMP)
     private Date lastModifiedDate;
 

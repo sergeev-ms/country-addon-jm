@@ -5,7 +5,12 @@
         xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
                       http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
 
-    <changeSet id="1" author="country">
+    <changeSet id="1" author="country" >
+        <preConditions onFail="MARK_RAN">
+            <not>
+                <tableExists tableName="COUNTRY_COUNTRY"/>
+            </not>
+        </preConditions>
         <createTable tableName="COUNTRY_COUNTRY">
             <column name="ID" type="UUID">
                 <constraints nullable="false" primaryKey="true" primaryKeyName="PK_COUNTRY_COUNTRY"/>
@@ -13,18 +18,21 @@
             <column name="VERSION" type="INT">
                 <constraints nullable="false"/>
             </column>
-            <column name="CREATED_BY" type="VARCHAR(255)"/>
-            <column name="CREATED_DATE" type="DATETIME"/>
-            <column name="DELETED_BY" type="VARCHAR(255)"/>
-            <column name="DELETED_DATE" type="DATETIME"/>
-            <column name="LAST_MODIFIED_BY" type="VARCHAR(255)"/>
-            <column name="LAST_MODIFIED_DATE" type="DATETIME"/>
+            <column name="CREATED_BY" type="VARCHAR(50)"/>
+            <column name="CREATE_TS" type="DATETIME"/>
+            <column name="DELETED_BY" type="VARCHAR(50)"/>
+            <column name="DELETE_TS" type="DATETIME"/>
+            <column name="UPDATED_BY" type="VARCHAR(50)"/>
+            <column name="UPDATE_TS" type="DATETIME"/>
             <column name="NAME" type="VARCHAR(255)"/>
             <column name="CODE" type="VARCHAR(5)"/>
             <column name="ISO" type="VARCHAR(5)"/>
         </createTable>
     </changeSet>
     <changeSet id="2" author="country">
+        <preConditions onFail="MARK_RAN">
+            <tableIsEmpty tableName="COUNTRY_COUNTRY"/>
+        </preConditions>
         <insert tableName="COUNTRY_COUNTRY" dbms="postgresql, mssql, hsqldb">
             <column name="ID" value="1b51b2ef-8864-f9ed-3ace-b4b3942387cf"/>
             <column name="VERSION" value="1"/>
@@ -143,5 +151,4 @@
             <column name="ISO" value="SA"/>
         </insert>
     </changeSet>
-
 </databaseChangeLog>
