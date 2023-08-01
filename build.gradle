@@ -3,7 +3,7 @@ buildscript {
         gradlePluginPortal()
     }
     dependencies {
-        classpath 'io.jmix.gradle:jmix-gradle-plugin:1.5.2'
+        classpath 'io.jmix.gradle:jmix-gradle-plugin:1.5.3'
     }
 }
 
@@ -24,7 +24,7 @@ subprojects {
     }
 
     jmix {
-        bomVersion = '1.5.2'
+        bomVersion = '1.5.3'
         projectId = 'country'
     }
 
